@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@yield('title','Home - Portfolio')</title>
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    @vite('resources/css/app.css')
+    @stack('styles')
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+    @include('partials.nav')
+
+    <!-- Main Content -->
+    @yield('content')
+
+    <!-- Footer -->
+    @include('partials.footer')
+
+
+@vite('resources/js/app.js')
+@stack('scripts')
+</body>
+</html>
